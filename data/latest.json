@@ -1,10 +1,10 @@
 {
-  "date": "09-Dec-2026",
-  "fii_buy": 21051.96,
-  "fii_sell": 17639.73,
-  "fii_net": 3412.23,
-  "dii_buy": 14969.54,
-  "dii_sell": 15623.98,
-  "dii_net": -654.44,
-  "fetched_at": "2026-12-10T01:12:53Z"
+  "date": "10-Dec-2026",
+  "fii_buy": 19896.43,
+  "fii_sell": 14910.87,
+  "fii_net": 4985.56,
+  "dii_buy": 18962.28,
+  "dii_sell": 15017.89,
+  "dii_net": 3944.39,
+  "fetched_at": "2026-12-11T04:01:06Z"
 }
